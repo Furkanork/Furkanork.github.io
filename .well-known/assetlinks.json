@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.furkanork.studytimer",
+    "sha256_cert_fingerprints": ["5F:19:6C:7A:F3:D2:92:32:14:1A:B3:58:C2:4E:9E:C0:C5:04:55:C8:1C:B3:1C:35:4C:9E:68:82:23:CB:18:F6"]
+  }
+}]
